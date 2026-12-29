@@ -3,6 +3,8 @@
 *An analytical study for international readers*  
 *Updated through 24 December 2026*
 
+![thumbnail Collage art, Egyptian eagle, Egyptian woman, few other Egyptian elements](./Egyptian-Heritage-Editorial-Collage.png)
+
 ---
 
 ## Executive Summary
