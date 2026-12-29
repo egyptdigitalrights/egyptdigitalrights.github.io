@@ -1,5 +1,7 @@
 # Analytical Report: Weaponization of Digital Influence Networks and Online Crowds in Targeting, Exclusion, and Shaping the Public Sphere
 
+![Facebook Investigation](./fbimg.jpeg)
+
 **Classification:** Monitoring and Analysis Report  
 **Topic:** Patterns of deploying digital crowd influence in pressure campaigns, defamation, and public opinion manipulation.  
 **Scope:** Digital behavior patterns, account networks, content circulation, and collective targeting mechanisms.  
