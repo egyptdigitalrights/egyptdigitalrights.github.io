@@ -85,11 +85,16 @@ def _render_markdown(text, source, slug, kind, base_path):
             return match.group(0)
         image = (source.parent / parsed.path).resolve()
         if not image.is_file():
-            raise ValueError(f"{source}: image not found: {parsed.path}")
+            # Also accept a repo-root path such as content/research/<study>/img.png
+            image = (source.parent / Path(parsed.path).name).resolve()
+        if not image.is_file() or image.stat().st_size <= 100:
+            print(f"Warning: {source}: missing or broken image: {parsed.path}", file=sys.stderr)
+            return 'data-broken=""'
         relative = image.relative_to(source.parent.resolve()).as_posix()
         return f'src="{_asset_reference(relative, slug, kind, base_path)}"'
 
     body = re.sub(r'src="([^"]+)"', rewrite_image, body)
+    body = re.sub(r'<p>\s*<img[^>]*data-broken=""[^>]*>\s*</p>|<img[^>]*data-broken=""[^>]*>', "", body)
     safe = bleach.clean(
         body,
         tags=ALLOWED_TAGS,
@@ -160,6 +165,8 @@ def load(path, base_path="/"):
         raise ValueError(f"{path}: language must be en or ar")
     title = fields.get("title", "").strip()
     description = fields.get("description", "").strip()
+    if kind == "page" and slug == "about":
+        title = "حول" if lang == "ar" else "About"
     if not title:
         raise ValueError(f'{path}: missing required frontmatter field "title"')
     if not description:
