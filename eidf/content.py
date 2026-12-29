@@ -191,6 +191,10 @@ def load(path, base_path="/"):
             files = sorted(p for p in path.parent.iterdir() if p.suffix.lower() in IMAGE_SUFFIXES and p.stat().st_size > 100)
             if files:
                 image = _asset_reference(files[0].name, slug, kind, base_path)
+    if kind == "research":
+        for broken in path.parent.iterdir():
+            if broken.suffix.lower() in IMAGE_SUFFIXES and broken.stat().st_size <= 100:
+                print(f"Warning: {broken} is empty or broken; upload it again", file=sys.stderr)
     return Document(
         slug=slug,
         lang=lang,

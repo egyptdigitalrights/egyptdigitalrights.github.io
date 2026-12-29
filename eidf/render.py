@@ -69,6 +69,10 @@ INTRODUCTIONS = {
 TEMPLATE_ROOT = Path(__file__).resolve().parent.parent / "theme" / "templates"
 STATIC_ROOT = Path(__file__).resolve().parent.parent / "theme" / "static"
 ARTS = []
+ICON = ('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" '
+        'stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{}</svg>')
+MOON = ICON.format('<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>')
+GLOBE = ICON.format('<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>')
 
 
 def _write(path, text):
@@ -157,21 +161,20 @@ def _navigation(lang, route, alternatives):
     )
     return (
         f'<a class="skip" href="#main">{labels["skip"]}</a><nav class="site-nav">'
+        f'<button type="button" id="theme" aria-label="{labels["theme"]}" title="{labels["theme"]}">{MOON}</button>'
         f'<a class="nav-brand" href="{BASE_PATH}{lang}/"><img src="{BASE_PATH}assets/images/logo-192.webp" '
-        'alt="" width="40" height="40"><span>EIDF</span></a>'
-        f'<div class="nav-links">{links}'
+        'alt="" width="36" height="36"><span>EIDF</span></a>'
+        f'<div class="nav-links">{links}</div>'
         f'<a class="language-switch" href="{BASE_PATH}{alternatives.get(other, other + "/")}" lang="{other}" '
-        f'hreflang="{other}">{labels["other"]}</a>'
-        f'<button type="button" id="theme" aria-label="{labels["theme"]}" title="{labels["theme"]}">◐</button></div></nav>'
+        f'hreflang="{other}">{GLOBE}<span>{labels["other"]}</span></a></nav>'
     )
 
 
 def _card(document, root=False):
     href = escape(BASE_PATH + _route(document))
-    thumbnail = ""
-    if document.image:
-        thumbnail = (f'<a class="research-thumb" href="{href}" tabindex="-1" aria-hidden="true">'
-                     f'<img src="{escape(_asset_url(document.image))}" alt="" loading="lazy" width="320" height="200"></a>')
+    source = _asset_url(document.image) if document.image else BASE_PATH + "assets/images/logo-192.webp"
+    thumbnail = (f'<a class="research-thumb" href="{href}" tabindex="-1" aria-hidden="true">'
+                 f'<img src="{escape(source)}" alt="" loading="lazy" width="320" height="200"></a>')
     published = f'<time datetime="{document.date}">{document.date}</time>' if document.date else ""
     language = f'<span>{NAV[document.lang]["language"]}</span>' if root else ""
     return _template("card.html", {
@@ -311,8 +314,10 @@ def _hero():
     if not ARTS:
         return ""
     first = ARTS[0]
-    return (f'<img class="hero-art" src="{first["src"]}" alt="{escape(first["alt"])}" width="{first["w"]}" '
-            f'height="{first["h"]}" fetchpriority="high" data-arts="{escape(json.dumps(ARTS))}">')
+    return ('<div class="window" dir="ltr"><div class="window-bar" aria-hidden="true">'
+            '<i></i><i></i><i></i><span>eidf : ascii-art</span></div>'
+            f'<img class="hero-art" src="{first["src"]}" alt="{escape(first["alt"])}" width="{first["w"]}" '
+            f'height="{first["h"]}" fetchpriority="high" data-arts="{escape(json.dumps(ARTS))}"></div>')
 
 
 def _listing(lang, documents, route, root=False):
