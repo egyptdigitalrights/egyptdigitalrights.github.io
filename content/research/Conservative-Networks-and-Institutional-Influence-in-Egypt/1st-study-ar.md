@@ -2,8 +2,8 @@
 
 *دراسة تحليلية منقحة — 24 ديسمبر 2026*  
 *تتناول وقائع تاريخية ومعاصرة، مع تحديث الوقائع المنشورة حتى 24 ديسمبر 2026.*
-![thumbnail Collage art, Egyptian eagle, Egyptian woman, few other Egyptian elements](./Egyptian-Heritage-Editorial-Collage.png)
 
+![thumbnail Well that's hard for some Egyptian elements](content/research/Conservative-Networks-and-Institutional-Influence-in-Egypt/Egyptian-Heritage-Editorial-Collage.png)
 
 ## الملخص
 
