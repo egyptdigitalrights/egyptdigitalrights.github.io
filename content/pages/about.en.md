@@ -22,6 +22,14 @@ We cite original public sources so readers can check claims independently, and a
 
 Research and publications are produced by academic and independent researchers. Unless stated otherwise, the views expressed in each piece are those of its authors and do not necessarily represent EIDF as a whole. Authors and contributors may use pseudonyms for their safety; EIDF verifies contributors' identities and keeps their real identities confidential.
 
+## Legal Status
+
+The initiative operates as an independent, unregistered entity in Egypt. It is not formally registered as a civil society organization or an NGO under Egyptian law, nor does it represent itself as a registered association or foundation.
+
+This approach reflects the nature and scope of the initiative's work, which primarily focuses on documentation, information gathering and analysis, Open-Source Intelligence (OSINT), and monitoring and analyzing patterns of Coordinated Inauthentic Behavior (CIB).
+
+Accordingly, the initiative does not claim registered institutional status or any legal personality that has not been formally acquired through official registration. Its activities are primarily research- and information-oriented, focusing on documentation, monitoring, and analytical work rather than the conventional institutional model of civil society organizations.
+
 ## Corrections and questions
 
 We make reasonable efforts to keep published information accurate and current. If you spot a possible error, have a question about our research, or want to request a correction, please [contact us](../contact/).
