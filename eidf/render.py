@@ -32,7 +32,7 @@ NAV = {
         "latest": "Latest research", "skip": "Skip to content",
     },
     "ar": {
-        "home": "الرئيسية", "research": "الأبحاث", "about": "من نحن", "legal": "قانوني", "contact": "تواصل معنا",
+        "home": "الرئيسية", "research": "الأبحاث", "about": "حول", "legal": "قانوني", "contact": "تواصل معنا",
         "other": "English", "search": "ابحث في الأبحاث", "empty": "لا توجد أبحاث مطابقة لبحثك.",
         "copyright": "جميع الحقوق محفوظة.", "language": "العربية", "toc": "المحتويات",
         "minutes": "دقيقة قراءة", "theme": "التبديل بين الوضع الفاتح والداكن", "results": "نتيجة",
