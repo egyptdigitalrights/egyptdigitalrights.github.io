@@ -9,7 +9,7 @@ from .render import INDEXNOW_KEY, SITE_URL
 def ping(output=Path("dist"), old_path=Path("old.json")):
     try:
         old_hashes = json.loads(old_path.read_text("utf-8"))
-    except FileNotFoundError:
+    except (FileNotFoundError, ValueError):
         old_hashes = {}
     new_hashes = json.loads((output / "hashes.json").read_text("utf-8"))
     site = urlparse(SITE_URL)

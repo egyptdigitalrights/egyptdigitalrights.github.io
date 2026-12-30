@@ -104,12 +104,12 @@ class BuildTests(unittest.TestCase):
             self.assertIn("en/research/first-study/", home)
             self.assertIn("assets/research/first-study/images/cover.jpg", en)
             self.assertTrue((output / "assets/research/first-study/images/cover.jpg").is_file())
-            self.assertEqual(schema["@graph"][-2]["image"], "https://egyptdigitalrights.github.io/assets/research/first-study/images/cover.jpg")
+            self.assertEqual(schema["@graph"][-2]["image"], "https://eidf.dpdns.org/assets/research/first-study/images/cover.jpg")
             self.assertIn("workTranslation", schema["@graph"][-2])
             self.assertIn("translationOfWork", ar)
             combined_feed = ET.parse(output / "rss.xml").getroot().find("channel")
             english_feed = ET.parse(output / "en/rss.xml").getroot().find("channel")
-            self.assertEqual(combined_feed.findtext("link"), "https://egyptdigitalrights.github.io/")
+            self.assertEqual(combined_feed.findtext("link"), "https://eidf.dpdns.org/")
             self.assertEqual(
                 {item.findtext("title") for item in combined_feed.findall("item")},
                 {"First study", "الدراسة الأولى"},
@@ -131,8 +131,8 @@ class BuildTests(unittest.TestCase):
             self.assertIn("Search research in English or Arabic", root)
             self.assertLess(root.index('class="hero-art"'), root.index('id="q"'))
             self.assertLess(root.index('id="q"'), root.index("<h1>"))
-            self.assertIn('href="https://egyptdigitalrights.github.io/en/"', root)
-            self.assertIn('href="https://egyptdigitalrights.github.io/ar/"', root)
+            self.assertIn('href="https://eidf.dpdns.org/en/"', root)
+            self.assertIn('href="https://eidf.dpdns.org/ar/"', root)
             self.assertIn('lang="ar" dir="rtl"', arabic)
             self.assertIn('class="language-switch"', english)
             self.assertIn("© ", root)
@@ -154,9 +154,9 @@ class BuildTests(unittest.TestCase):
             self.assertTrue((output / "rss.xml").is_file())
             self.assertTrue((output / "en/rss.xml").is_file())
             self.assertTrue((output / "ar/rss.xml").is_file())
-            self.assertIn("Sitemap: https://egyptdigitalrights.github.io/sitemap.xml", (output / "robots.txt").read_text("utf-8"))
-            self.assertIn("https://egyptdigitalrights.github.io/", (output / "rss.xml").read_text("utf-8"))
-            self.assertIn("https://egyptdigitalrights.github.io/en/", (output / "en/rss.xml").read_text("utf-8"))
+            self.assertIn("Sitemap: https://eidf.dpdns.org/sitemap.xml", (output / "robots.txt").read_text("utf-8"))
+            self.assertIn("https://eidf.dpdns.org/", (output / "rss.xml").read_text("utf-8"))
+            self.assertIn("https://eidf.dpdns.org/en/", (output / "en/rss.xml").read_text("utf-8"))
             self.assertEqual(
                 (output / "7f3c9a1e5b2d48c6a0e4f917d3b85c21.txt").read_text("utf-8"),
                 "7f3c9a1e5b2d48c6a0e4f917d3b85c21",
@@ -166,12 +166,12 @@ class BuildTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
             (output / "hashes.json").write_text(json.dumps({
-                "https://egyptdigitalrights.github.io/en/": "new",
-                "https://egyptdigitalrights.github.io.evil/en/": "new",
+                "https://eidf.dpdns.org/en/": "new",
+                "https://eidf.dpdns.org.evil/en/": "new",
             }), "utf-8")
             old_path = output / "old.json"
             old_path.write_text(json.dumps({
-                "https://egyptdigitalrights.github.io/en/": "old",
+                "https://eidf.dpdns.org/en/": "old",
             }), "utf-8")
             response = MagicMock()
             response.__enter__.return_value.status = 202
@@ -179,13 +179,13 @@ class BuildTests(unittest.TestCase):
                 ping(output, old_path)
             request = urlopen.call_args.args[0]
             body = json.loads(request.data)
-            self.assertEqual(body["host"], "egyptdigitalrights.github.io")
-            self.assertEqual(body["urlList"], ["https://egyptdigitalrights.github.io/en/"])
+            self.assertEqual(body["host"], "eidf.dpdns.org")
+            self.assertEqual(body["urlList"], ["https://eidf.dpdns.org/en/"])
 
     def test_indexnow_skips_requests_when_hashes_are_unchanged(self):
         with tempfile.TemporaryDirectory() as directory:
             output = Path(directory)
-            hashes = {"https://egyptdigitalrights.github.io/en/": "same"}
+            hashes = {"https://eidf.dpdns.org/en/": "same"}
             (output / "hashes.json").write_text(json.dumps(hashes), "utf-8")
             old_path = output / "old.json"
             old_path.write_text(json.dumps(hashes), "utf-8")

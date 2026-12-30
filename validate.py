@@ -7,8 +7,11 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+import eidf  # noqa: F401  (sets SITE_URL to the public domain)
+
+
 ROOT = Path("dist")
-SITE_URL = (os.environ.get("SITE_URL") or "https://egyptdigitalrights.github.io/").rstrip("/")
+SITE_URL = os.environ["SITE_URL"].rstrip("/")
 
 
 class PageParser(HTMLParser):
