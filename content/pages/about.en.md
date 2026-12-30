@@ -6,7 +6,7 @@ The Egyptian Initiative for Digital Freedom (EIDF) is an independent research an
 
 ## Our status
 
-EIDF is independent. We are not affiliated with any government, political party, religious or armed group, company, or organisation, and we do not engage in political activity. Nothing on this site should be read as the position of any institution or person named in our research.
+EIDF is independent. We are not affiliated with any government, political party, religious group, company, or organisation, and we do not engage in political activity. Nothing on this site should be read as the position of any institution or person named in our research.
 
 ## What we document
 
