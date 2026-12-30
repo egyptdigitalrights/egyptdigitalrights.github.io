@@ -27,14 +27,14 @@ NAV = {
     "en": {
         "home": "Home", "research": "Research", "about": "About", "legal": "Legal", "contact": "Contact",
         "other": "العربية", "search": "Search research", "empty": "No research matches your search.",
-        "copyright": "All rights reserved.", "language": "English", "toc": "Contents",
+        "copyright": "Content licensed under CC BY 4.0.", "language": "English", "toc": "Contents",
         "minutes": "min read", "theme": "Switch light or dark theme", "results": "results",
         "latest": "Latest research", "skip": "Skip to content",
     },
     "ar": {
         "home": "الرئيسية", "research": "الأبحاث", "about": "حول", "legal": "قانوني", "contact": "تواصل معنا",
         "other": "English", "search": "ابحث في الأبحاث", "empty": "لا توجد أبحاث مطابقة لبحثك.",
-        "copyright": "جميع الحقوق محفوظة.", "language": "العربية", "toc": "المحتويات",
+        "copyright": "المحتوى مرخّص بموجب CC BY 4.0.", "language": "العربية", "toc": "المحتويات",
         "minutes": "دقيقة قراءة", "theme": "التبديل بين الوضع الفاتح والداكن", "results": "نتيجة",
         "latest": "أحدث الأبحاث", "skip": "انتقل إلى المحتوى",
     },
@@ -58,12 +58,12 @@ INTRODUCTIONS = {
     "en": (
         ORGANIZATIONS["en"],
         "Independent research and documentation on digital freedom in Egypt.",
-        "EIDF is an independent project, not affiliated with any government, party, religious or armed group, company or organisation.",
+        "EIDF is an independent project, not affiliated with any government, party, religious group, company or organisation.",
     ),
     "ar": (
         ORGANIZATIONS["ar"],
         "أبحاث وتوثيق مستقل حول الحرية الرقمية في مصر.",
-        "المبادرة مشروع مستقل، لا يتبع أي حكومة أو حزب أو جماعة دينية أو مسلحة أو شركة أو منظمة.",
+        "المبادرة مشروع مستقل، لا يتبع أي حكومة أو حزب أو جماعة دينية أو شركة أو منظمة.",
     ),
 }
 TEMPLATE_ROOT = Path(__file__).resolve().parent.parent / "theme" / "templates"
@@ -288,6 +288,7 @@ def _article(document, documents):
         "publisher": {"@id": SITE_URL + "#org"},
         "author": {"@type": "Person", "name": document.author} if document.author else {"@id": SITE_URL + "#org"},
         "isAccessibleForFree": True,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
     }
     if research:
         node["image"] = _absolute_asset(image) or SITE_URL + "assets/images/logo.png"
