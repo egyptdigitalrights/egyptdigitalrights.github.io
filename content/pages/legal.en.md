@@ -6,9 +6,11 @@ description: EIDF legal disclaimer, sourcing policy, and copyright information.
 
 The Egyptian Initiative for Digital Freedom (EIDF) is an independent research and documentation project. The information on this site is provided for general information and research purposes only.
 
+For more details, see the [full legal document](https://drive.proton.me/urls/ZDMRBYAWH4#QNIYAQr28GVA) (Proton Drive, external link).
+
 ## Our status
 
-EIDF is an independent project. We are not affiliated with any government, political party, religious or armed group, company, or organisation, and we do not engage in political activity. Nothing on this site should be read as the position of any institution or person named in our research.
+EIDF is an independent project. We are not affiliated with any government, political party, religious group, company, or organisation, and we do not engage in political activity. Nothing on this site should be read as the position of any institution or person named in our research.
 
 ## Legal status
 
@@ -54,6 +56,10 @@ If you believe content on this site infringes your rights, or you have a request
 
 To the fullest extent permitted by law, EIDF is not liable for any loss or damage arising from reliance on the information on this site, or from the actions of third parties whose content is linked from it.
 
-## Copyright
+## Copyright and licence
 
-Unless otherwise stated, the content on this site is published by EIDF or its authors. Quotation of short extracts for research, commentary, or news purposes CC-BY License
+Unless otherwise stated, the text and research published on this site by EIDF and its authors are licensed under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You may copy, share, translate and adapt this material for any purpose, provided that you credit the author (or EIDF where no author is named), link to the original page and to the licence, and indicate if you made changes.
+
+The licence does not cover third-party material quoted or shown on this site, the EIDF name and logo, or the website's source code.
