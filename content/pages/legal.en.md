@@ -10,6 +10,10 @@ The Egyptian Initiative for Digital Freedom (EIDF) is an independent research an
 
 EIDF is an independent project. We are not affiliated with any government, political party, religious or armed group, company, or organisation, and we do not engage in political activity. Nothing on this site should be read as the position of any institution or person named in our research.
 
+## Legal status
+
+EIDF is an independent entity that is not officially registered in Egypt as a civil society organisation or NGO, and it does not operate as a registered association or foundation. It is a research and documentation project that gathers and analyses information using open-source intelligence (OSINT) and documents Coordinated Inauthentic Behavior (CIB). We do not offer services of any kind, legal or otherwise, nor do we claim to.
+
 ## Sources and verification
 
 Our research draws on information that is already publicly available. This includes:

@@ -24,6 +24,8 @@ Research and publications are produced by academic and independent researchers. 
 
 ## Legal Status
 
+EIDF is a research project documenting Coordinated Inauthentic Behavior (CIB). We do not offer services of any kind, nor do we claim to.
+
 The initiative operates as an independent, unregistered entity in Egypt. It is not formally registered as a civil society organization or an NGO under Egyptian law, nor does it represent itself as a registered association or foundation.
 
 This approach reflects the nature and scope of the initiative's work, which primarily focuses on documentation, information gathering and analysis, Open-Source Intelligence (OSINT), and monitoring and analyzing patterns of Coordinated Inauthentic Behavior (CIB).
