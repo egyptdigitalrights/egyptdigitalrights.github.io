@@ -76,6 +76,8 @@ def check_html_files(errors):
         parser = PageParser()
         parser.feed(text)
         for url in parser.remote_requests:
+            if url == "https://cloud.umami.is/script.js":  # analytics, disclosed on /privacy/
+                continue
             errors.append(f"{page}: third-party request in page markup {url}")
         if not parser.schema:
             errors.append(f"{page}: missing schema.org JSON-LD")
