@@ -4,7 +4,7 @@ description: Contact EIDF with research questions, corrections, or content reque
 ---
 ## Get in touch
 
-For general questions, research enquiries, or feedback, email [egyptdigitalrights.cymbal152@passinbox.com](mailto:egyptdigitalrights.cymbal152@passinbox.com).
+For general questions, research enquiries, or feedback, email [eidf@tuta.io](mailto:eidf@tuta.io).
 
 ## Corrections and content requests
 

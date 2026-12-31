@@ -4,7 +4,7 @@ description: تواصل مع المبادرة للاستفسارات البحث�
 ---
 ## تواصل معنا
 
-للاستفسارات العامة أو الأسئلة المتعلقة بالأبحاث أو لإرسال ملاحظاتك، راسلنا على [egyptdigitalrights.cymbal152@passinbox.com](mailto:egyptdigitalrights.cymbal152@passinbox.com).
+للاستفسارات العامة أو الأسئلة المتعلقة بالأبحاث أو لإرسال ملاحظاتك، راسلنا على [eidf@tuta.io](mailto:eidf@tuta.io).
 
 ## التصويبات وطلبات المحتوى
 
